@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15151a">
+<title>Entrar | Hardzone</title>
+<link rel="shortcut icon" href="img/produtos/logohardzone.png" type="image/x-icon">
+<link rel="stylesheet" href="styleLOGIN.css">
+<link rel="stylesheet" href="login.js"> 
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  </div>
+<header class="main">
+  <div class="wrap head-row">
+  </div>
+</header>
+
+<main class="login-page">
+  <section class="login-shell" aria-label="Área de acesso à conta">
+    <aside class="login-aside">
+      <div><a href="trabalho.html" class="logo">hard<span>zone</span></a>
+        <div class="eyebrow">Sua experiência gamer começa aqui</div>
+        <h1>Bem-vindo de volta à sua zona.</h1>
+        <p>Acesse sua conta para acompanhar pedidos, salvar seus produtos favoritos e aproveitar uma experiência de compra mais prática.</p>
+        <div class="login-benefits">
+          <span><b>✓</b> Acompanhe seus pedidos</span>
+          <span><b>✓</b> Seus dados em um só lugar</span>
+          <span><b>✓</b> Ofertas e novidades</span>
+          <span><b>✓</b> Mais praticidade nas compras</span>
+        </div>
+      </div>
+     
+      <div class="aside-foot">HARDZONE · HARDWARE E PERIFÉRICOS</div>
+    </aside>
+
+    <div class="login-form-area">
+      <a class="back-link" href="trabalho.html">← Voltar para a loja</a>
+      <h2>Entrar na sua conta</h2>
+      <p class="form-intro">Informe seus dados para continuar.</p>
+      <form class="account-form" id="loginForm">
+        <div>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="exemplo@gmail.com" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="password">Senha</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" placeholder="Digite sua senha" autocomplete="current-password" minlength="6" required>
+            <button class="password-toggle" type="button" id="togglePassword" aria-label="Mostrar senha">Mostrar</button>
+          </div>
+        </div>
+        <div class="login-options">
+          <label class="remember"><input type="checkbox" name="remember"> Manter conectado</label>
+          <a href="#" id="forgotPassword">Esqueci minha senha</a>
+        </div>
+        <div class="login-message" id="loginMessage" role="status" aria-live="polite"></div>
+        <button class="login-submit" type="submit">Entrar</button>
+      </form>
+      <p class="switch-account">Ainda não tem uma conta? <a href="#" id="createAccount">Criar cadastro</a></p>
+      <p class="login-security"><span>●</span> Acesse sua conta Hardzone</p>
+    </div>
+  </section>
+  <div class="texto" id="texto"> 
+    <br>
+    <span>Atendimento: <b>seg a sex, 9h às 18h</b></span>
+</div>
+
+</main>
+
+</body>
+</html>

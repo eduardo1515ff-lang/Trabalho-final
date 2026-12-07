@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monte seu PC | Hardzone</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="monte-seu-pc.css">
+<link rel="shortcut icon" href="img/produtos/logohardzone.png" type="image/x-icon">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>🚀 Monte seu setup do seu jeito</span><span><a href="trabalho.html">Voltar para a loja</a></span></div></div>
+<header class="main"><div class="wrap head-row"><a href="trabalho.html" class="logo">hard<span>zone</span></a><div class="builder-header"><strong>MONTE SEU PC</strong><small>Escolha as peças e acompanhe o total em tempo real</small></div><div class="actions"><a href="pedidos.html"><small>Acompanhe seus</small><b>Pedidos</b></a><a href="trabalho.html"><small>Voltar à</small><b>Loja</b></a></div></div></header>
+<main class="wrap pc-builder">
+  <section class="builder-intro"><div><span class="eyebrow">HARDZONE PC BUILDER</span><h1>Monte seu PC</h1><p>Selecione os componentes, confira a compatibilidade básica e monte sua configuração.</p></div><div class="builder-chip">🧩 Compatibilidade básica</div></section>
+  <div class="builder-layout">
+    <section class="builder-parts"><div class="builder-section-head"><h2>Configuração</h2><button id="clearBuild" class="text-button">Limpar montagem</button></div><div id="builderSlots" class="builder-slots"></div>
+      <div class="builder-notice" id="compatNotice">Selecione os componentes. A compatibilidade de soquete e tipo de memória será verificada quando houver informações identificáveis no nome do produto.</div>
+      <div class="builder-actions"><button id="addBuildCart" class="builder-add" disabled>Adicionar montagem ao carrinho</button><button id="saveBuild" class="builder-save">Salvar configuração neste navegador</button></div>
+    </section>
+    <aside class="builder-summary"><h2>Resumo da montagem</h2><div class="summary-total" id="buildTotal">R$ 0,00</div><small>Preço estimado no Pix (10% OFF)</small><div class="summary-line"><span>Preço normal</span><b id="buildRegular">R$ 0,00</b></div><div class="summary-line"><span>Economia no Pix</span><b id="buildSaving">R$ 0,00</b></div><div class="progress-label"><span>Status do PC</span><b id="buildProgressText">0 de 8 peças</b></div><div class="progress-track"><span id="buildProgress"></span></div><p class="summary-hint" id="buildHint">Escolha as peças obrigatórias para completar sua montagem.</p><div class="summary-items" id="summaryItems"></div><div class="power-estimate"><span>⚡ Consumo estimado</span><b id="powerEstimate">Aguardando componentes</b></div><p class="summary-disclaimer">Valores e especificações são demonstrativos do catálogo local. Confirme os detalhes técnicos e a compatibilidade antes da compra. A montagem não representa teste físico das peças.</p></aside>
+  </div>
+</main>
+<div class="picker" id="componentPicker" hidden><div class="picker-backdrop" data-close-picker></div><section class="picker-panel" role="dialog" aria-modal="true" aria-labelledby="pickerTitle"><div class="picker-head"><div><small>SELECIONE UM COMPONENTE</small><h2 id="pickerTitle">Escolher peça</h2></div><button id="closePicker" aria-label="Fechar">✕</button></div><input id="pickerSearch" type="search" placeholder="Buscar por nome ou modelo"><div class="picker-results" id="pickerResults"></div></section></div>
+<script src="catalog-data.js"></script><script src="monte-seu-pc.js"></script>
+</body></html>

@@ -1,0 +1,392 @@
+
+/* ========================================
+   PÁGINA EXCLUSIVA DE LOGIN
+======================================== */
+
+/* Layout principal */
+.login-page {
+    min-height: calc(100vh - 170px);
+    display: grid;
+    place-items: center;
+    padding: 48px 10px;
+}
+
+/* Container do login */
+.login-shell {
+    width: min(100%, 2000px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 18px 55px #0002;
+}
+
+/* ========================================
+   PAINEL LATERAL
+======================================== */
+
+.login-aside {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 52px 42px;
+    background: linear-gradient(
+        145deg,
+        #15151a 5%,
+        #3a0f0e 62%,
+        #e5322d
+    );
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 900px;
+}
+
+/* Elemento decorativo */
+.login-aside:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 400px;
+    height: 400px;
+    border: 1px solid #ff000024;
+    border-radius: 50%;
+    right: -100px;
+    bottom: -110px;
+    box-shadow:
+        0 0 0 35px #ffffff0b,
+        0 0 0 75px #ffffff08;
+}
+
+/* Logo */
+.login-aside .logo {
+    font-size: 20px;
+    color: #ff0800;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bolder;
+
+}
+.logo{
+    font-size:28px;
+    font-weight:800;
+    letter-spacing:-1px;
+}
+
+.logo span{
+    color:#fff
+}
+
+
+/* Textos */
+.login-aside .eyebrow {
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 70px;
+}
+
+.login-aside h1 {
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.08;
+    margin: 12px 0;
+}
+
+.login-aside p {
+    color: #ffffffc9;
+    max-width: 350px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Benefícios */
+.login-benefits {
+    display: grid;
+    gap: 14px;
+    margin-top: 34px;
+}
+
+.login-benefits span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #ffffffdf;
+}
+
+.login-benefits b {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #ff0000;
+    color: #fff;
+}
+
+/* Rodapé lateral */
+.login-aside .aside-foot {
+    font-size: 12px;
+    color: #bdbdbd9c;
+    margin-top: 44px;
+}
+
+/* ========================================
+   ÁREA DO FORMULÁRIO
+======================================== */
+
+.login-form-area {
+    padding: 52px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+/* Link de retorno */
+.login-form-area .back-link {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 34px;
+}
+
+.login-form-area .back-link:hover {
+    color: var(--accent);
+}
+
+/* Títulos e introdução */
+.login-form-area h2 {
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.login-form-area .form-intro {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+/* ========================================
+   CAMPOS DO FORMULÁRIO
+======================================== */
+
+.account-form {
+    display: grid;
+    gap: 17px;
+}
+
+/* Labels */
+.account-form label {
+    font-size: 13px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 7px;
+}
+
+/* Inputs */
+.account-form input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background:  var(--bg);
+    color: var(--text);
+    font: inherit;
+    outline: none;
+    transition:
+        border-color .2s,
+        box-shadow .2s;
+}
+
+/* Estados dos inputs */
+.account-form input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px #ff0a0a20;
+}
+
+.account-form input::placeholder {
+    color: var(--muted);
+}
+
+/* ========================================
+   SENHA
+======================================== */
+
+.password-wrap {
+    position: relative;
+}
+
+.password-wrap input {
+    padding-right: 70px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px;
+}
+
+/* ========================================
+   OPÇÕES DE LOGIN
+======================================== */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.remember input {
+    accent-color: var(--accent);
+}
+
+.login-options a,
+.switch-account a {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* ========================================
+   BOTÃO DE LOGIN
+======================================== */
+
+.login-submit {
+    width: 100%;
+    padding: 14px;
+    background: var(--accent);
+    color: #000000;
+    border-radius: 7px;
+    font-weight: 800;
+    margin-top: 3px;
+    transition:
+        background .2s,
+        transform .2s;
+}
+
+.login-submit:hover {
+    background: var(--accent-dark);
+    transform: translateY(-1px);
+}
+
+/* ========================================
+   MENSAGENS E FEEDBACK
+======================================== */
+
+.login-message {
+    display: none;
+    padding: 11px 13px;
+    border-radius: 7px;
+    background: #e5322d12;
+    border: 1px solid #e5322d40;
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.login-message.show {
+    display: block;
+}
+
+/* ========================================
+   ALTERNAR CONTA E SEGURANÇA
+======================================== */
+
+.switch-account {
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 24px;
+}
+
+.login-security {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 26px;
+}
+
+.login-security span {
+    color: var(--green);
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+/* Tablets e dispositivos menores */
+@media (max-width: 760px) {
+
+    .login-page {
+        padding: 24px 12px;
+    }
+
+    .login-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .login-aside {
+        min-height: 310px;
+        padding: 30px;
+    }
+
+    .login-aside .eyebrow {
+        margin-top: 34px;
+    }
+
+    .login-benefits {
+        grid-template-columns: 1fr 1fr;
+        margin-top: 22px;
+    }
+
+    .login-aside .aside-foot {
+        margin-top: 25px;
+    }
+
+    .login-form-area {
+        padding: 34px 26px;
+    }
+
+    .login-form-area .back-link {
+        margin-bottom: 24px;
+    }
+}
+.texto{
+    padding-left: 15px;
+    text-align: left;
+}
+/* Smartphones */
+@media (max-width: 420px) {
+
+    .login-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .login-aside {
+        min-height: 350px;
+    }
+
+    .login-options {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
